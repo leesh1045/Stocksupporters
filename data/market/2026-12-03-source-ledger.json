@@ -1,0 +1,72 @@
+{
+  "analysis_cutoff": "2026-12-03T11:35:00+09:00",
+  "source_verification_completed_at": "2026-12-03T11:41:22.254528+09:00",
+  "web_retrieval_window": "2026-12-03 11:35 KST 이후, 완료시각 이전; 개별 웹 호출의 정확한 시각은 미기록",
+  "sources": [
+    {
+      "id": "BOK",
+      "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&oldMenuNo=201150&programType=newsData&relate=Y",
+      "published": "2026-11-26",
+      "period": "2026-11-26 policy decision",
+      "status": "총괄 원문 재확인: 3.00% -> 3.25%"
+    },
+    {
+      "id": "FED",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "published": "2026-10-28",
+      "period": "2026-10-28 policy decision",
+      "status": "총괄 원문 재확인: 3.75~4.00% 동결"
+    },
+    {
+      "id": "FOMC",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "published": null,
+      "period": "2026 meeting calendar",
+      "status": "총괄 확인: 다음 예정 회의 12/8~9 미국 현지일"
+    },
+    {
+      "id": "SK",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "published": "2026-10-28",
+      "period": "2026-Q3 ended 2026-09-30",
+      "status": "총괄 원문 재확인: 실적과 회사 전망 구분, 잠정 실적"
+    },
+    {
+      "id": "SAMSUNG",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+      "published": "2026-10-29",
+      "period": "2026-Q3 ended 2026-09-30",
+      "status": "총괄 원문 재확인: 실적과 회사 전망 구분"
+    },
+    {
+      "id": "TF",
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "published": "2026-12-01",
+      "period": "2026-Q3 estimates and Q4 forecast",
+      "status": "총괄 원문 재확인: 산업 추정·가격 전망, 실현값 아님"
+    },
+    {
+      "id": "YAHOO-000660",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=1y&interval=1d&events=div%2Csplits",
+      "published": null,
+      "period": "2025-12-03~2026-12-02",
+      "retrieved_at": "2026-12-03T11:37:23.974652+09:00",
+      "status": "244 일봉 저장·총괄 계산, 원시 종가. 12/3 일봉 제외"
+    },
+    {
+      "id": "YAHOO-005930",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=1y&interval=1d&events=div%2Csplits",
+      "published": null,
+      "period": "2025-12-03~2026-12-02",
+      "retrieved_at": "2026-12-03T11:37:26.779692+09:00",
+      "status": "244 일봉 저장·총괄 계산, 원시 종가. 12/3 일봉 제외"
+    }
+  ],
+  "excluded_from_final_numeric_claims": [
+    "전일 환율·외인 순매수 보도값: 시장 전체와 종목별 수급 혼동 방지; 총괄 1차 원자료 독립 검증 미완료",
+    "장중 웹 시세: 정확한 체결 시각 미확인, 20분 지연; 기술 분석에 미사용",
+    "한경 시세 거래량: 단위/거래대금 정합성 미확인, 미사용",
+    "유료 시장 보고서 공개 요약: 상세 가정 미확인, 최종 정량 근거로 미사용",
+    "서브에이전트 R1 기술지표 및 R2 부등호 오류: 폐기"
+  ]
+}
