@@ -1,0 +1,110 @@
+{
+  "url": "https://polling.finance.naver.com/api/realtime/domestic/stock/000660",
+  "retrieved_at": "2026-12-03T15:16:48.836515+09:00",
+  "response": {
+    "pollingInterval": 7000,
+    "datas": [
+      {
+        "itemCode": "000660",
+        "stockName": "SK하이닉스",
+        "stockExchangeType": {
+          "code": "KS",
+          "zoneId": "Asia/Seoul",
+          "nationType": "KOR",
+          "delayTime": 0,
+          "startTime": "0900",
+          "endTime": "1530",
+          "closePriceSendTime": "1630",
+          "nameKor": "코스피",
+          "nameEng": "KOSPI",
+          "nationCode": "KOR",
+          "nationName": "대한민국",
+          "stockType": "domestic",
+          "name": "KOSPI"
+        },
+        "closePrice": "1,328,000",
+        "compareToPreviousClosePrice": "37,000",
+        "compareToPreviousPrice": {
+          "code": "2",
+          "text": "상승",
+          "name": "RISING"
+        },
+        "fluctuationsRatio": "2.87",
+        "tradeStopType": {
+          "code": "1",
+          "text": "운영.Trading",
+          "name": "TRADING"
+        },
+        "tradableStatus": "tradable",
+        "tradableStatusCode": "ok",
+        "tradableStatusUpdatedAt": "2026-12-03T08:01:34.833+09:00",
+        "openPrice": "1,286,000",
+        "highPrice": "1,364,000",
+        "lowPrice": "1,279,000",
+        "accumulatedTradingVolume": "2,979,892",
+        "accumulatedTradingValue": "3조 9,557억",
+        "marketStatus": "OPEN",
+        "marketStatusDetailType": "open",
+        "localTradedAt": "2026-12-03T15:16:48.581276+09:00",
+        "overMarketPriceInfo": {
+          "tradingSessionType": "REGULAR_MARKET",
+          "overMarketStatus": "OPEN",
+          "overPrice": "1,328,000",
+          "openPrice": "1,276,000",
+          "highPrice": "1,363,000",
+          "lowPrice": "1,272,000",
+          "compareToPreviousPrice": {
+            "code": "2",
+            "text": "상승",
+            "name": "RISING"
+          },
+          "compareToPreviousClosePrice": "37,000",
+          "fluctuationsRatio": "2.87",
+          "localTradedAt": "2026-12-03T15:16:48.581292+09:00",
+          "tradeStopType": {
+            "code": "1",
+            "text": "운영.Trading",
+            "name": "TRADING"
+          },
+          "tradableStatus": "tradable",
+          "tradableStatusCode": "ok",
+          "tradableStatusUpdatedAt": "2026-12-03T07:10:12.063+09:00",
+          "accumulatedTradingVolume": "1,503,143",
+          "accumulatedTradingValue": "1조 9,823억",
+          "accumulatedTradingVolumeRaw": "1503143",
+          "accumulatedTradingValueRaw": "1982303000000"
+        },
+        "integratedPriceInfo": {
+          "openPrice": "1,276,000",
+          "highPrice": "1,364,000",
+          "lowPrice": "1,272,000",
+          "accumulatedTradingVolume": "4,483,035",
+          "accumulatedTradingValue": "5조 9,380억",
+          "accumulatedTradingVolumeRaw": "4483035",
+          "accumulatedTradingValueRaw": "5937969000000"
+        },
+        "isinCode": "KR7000660001",
+        "myDataCode": null,
+        "stockEndUrl": null,
+        "currencyType": {
+          "code": "KRW",
+          "text": "Republic of Korea won",
+          "name": "KRW"
+        },
+        "symbolCode": "000660",
+        "marketSessionType": "regularMarket",
+        "closePriceRaw": "1328000",
+        "compareToPreviousClosePriceRaw": "37000",
+        "fluctuationsRatioRaw": "2.87",
+        "openPriceRaw": "1286000",
+        "highPriceRaw": "1364000",
+        "lowPriceRaw": "1279000",
+        "accumulatedTradingVolumeRaw": "2979892",
+        "accumulatedTradingValueRaw": "3955666000000",
+        "marketValueFull": "938,629,195,504,000",
+        "marketValueFullRaw": "938629195504000"
+      }
+    ],
+    "time": "20261203151648"
+  }
+}
